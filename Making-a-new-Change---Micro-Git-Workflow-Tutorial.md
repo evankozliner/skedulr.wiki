@@ -1,7 +1,7 @@
 # Making a new Change / Micro Git Workflow Tutorial
 So you want to make a change or add a feature! Good! Here is the workflow:
 
-###1. Pull the latest changes down
+### 1. Pull the latest changes down
 
 This will ensure that you're working with the latest version of the code base. You should *always* try to do this before you start working so you don't end up using old code and needing to rewrite your work.
 
@@ -15,7 +15,7 @@ Notice the `--rebase` option here. This is optional, but it can provide a cleane
 
 It's worth noting that this will need to be done again if you change branches. 
 
-###2. Create a branch
+### 2. Create a branch
 
 `git checkout -b my_new_feature` ***or*** `git branch my_new_feature` followed by `git checkout my_new_feature`
 
@@ -85,7 +85,7 @@ Now we're ready to show everyone else our feature. Lets push our local branch to
 
 This will push our changes into our own personal remote branch.
 
-###5. Get feedback
+### 5. Get feedback
 
 Now when you visit the [repository](https://github.com/evankozliner/Capstone) you'll notice that git has prompted you to pull against master. 
 
